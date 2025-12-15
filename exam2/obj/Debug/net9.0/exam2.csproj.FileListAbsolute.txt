@@ -1,0 +1,15 @@
+C:\Users\Студент\Desktop\MySoluton18\exam2\bin\Debug\net9.0\exam2.exe
+C:\Users\Студент\Desktop\MySoluton18\exam2\bin\Debug\net9.0\exam2.deps.json
+C:\Users\Студент\Desktop\MySoluton18\exam2\bin\Debug\net9.0\exam2.runtimeconfig.json
+C:\Users\Студент\Desktop\MySoluton18\exam2\bin\Debug\net9.0\exam2.dll
+C:\Users\Студент\Desktop\MySoluton18\exam2\bin\Debug\net9.0\exam2.pdb
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.AssemblyInfoInputs.cache
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.AssemblyInfo.cs
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.dll
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\refint\exam2.dll
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.pdb
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.genruntimeconfig.cache
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\ref\exam2.dll
+C:\Users\Студент\Desktop\MySoluton18\exam2\obj\Debug\net9.0\exam2.sourcelink.json
