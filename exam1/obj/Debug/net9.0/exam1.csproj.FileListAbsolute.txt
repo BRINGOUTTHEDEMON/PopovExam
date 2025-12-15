@@ -1,0 +1,14 @@
+C:\Users\Студент\Desktop\MySoluton18\exam1\bin\Debug\net9.0\exam1.exe
+C:\Users\Студент\Desktop\MySoluton18\exam1\bin\Debug\net9.0\exam1.deps.json
+C:\Users\Студент\Desktop\MySoluton18\exam1\bin\Debug\net9.0\exam1.runtimeconfig.json
+C:\Users\Студент\Desktop\MySoluton18\exam1\bin\Debug\net9.0\exam1.dll
+C:\Users\Студент\Desktop\MySoluton18\exam1\bin\Debug\net9.0\exam1.pdb
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.AssemblyInfoInputs.cache
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.AssemblyInfo.cs
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.dll
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\refint\exam1.dll
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.pdb
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\exam1.genruntimeconfig.cache
+C:\Users\Студент\Desktop\MySoluton18\exam1\obj\Debug\net9.0\ref\exam1.dll
